@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>var mobiles = [
+    "iPhone 15",
+    "Samsung S24",
+    "Google Pixel 9",
+    "OnePlus 12",
+    "Xiaomi 14"
+];
+
+// Add New Mobile
+mobiles.push("Vivo V30");
+
+// Remove One Mobile
+mobiles.pop();
+
+document.write("========== MOBILE INVENTORY ==========<br>");
+
+for (var i = 0; i < mobiles.length; i++) {
+    document.write((i + 1) + ". " + mobiles[i] + "<br>");
+}
+
+document.write("======================================<br>");
+document.write("Total Mobiles: " + mobiles.length);</script>
+</body>
+</html>

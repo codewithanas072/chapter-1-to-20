@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>var amount = Number(prompt("Enter Order Amount:"));
+var delivery;
+var finalAmount;
+
+if (amount >= 100) {
+    delivery = 0;
+}
+else if (amount >= 50) {
+    delivery = 5;
+}
+else {
+    delivery = 10;
+}
+
+finalAmount = amount + delivery;
+
+document.write("========== DELIVERY BILL ==========<br>");
+document.write("Order Amount: $" + amount + "<br>");
+document.write("Delivery Charges: $" + delivery + "<br>");
+document.write("Final Amount: $" + finalAmount + "<br>");
+document.write("===================================");</script>
+</body>
+</html>

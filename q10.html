@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>var name = prompt("Enter Employee Name:");
+var salary = Number(prompt("Enter Basic Salary:"));
+
+var bonus;
+
+if (salary >= 5000) {
+    bonus = salary * 20 / 100;
+}
+else if (salary >= 3000) {
+    bonus = salary * 10 / 100;
+}
+else {
+    bonus = salary * 5 / 100;
+}
+
+var finalSalary = salary + bonus;
+
+document.write("========== SALARY SLIP ==========<br>");
+document.write("Employee: " + name + "<br>");
+document.write("Basic Salary: $" + salary + "<br>");
+document.write("Bonus: $" + bonus + "<br>");
+document.write("Final Salary: $" + finalSalary + "<br>");
+document.write("=================================");</script>
+</body>
+</html>

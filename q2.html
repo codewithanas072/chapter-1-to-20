@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>var name = prompt("Enter Student Name:");
+var totalMarks = Number(prompt("Enter Total Marks:"));
+var obtainedMarks = Number(prompt("Enter Obtained Marks:"));
+
+var percentage = (obtainedMarks / totalMarks) * 100;
+var grade;
+var result;
+
+if (percentage >= 80) {
+    grade = "A";
+}
+else if (percentage >= 70) {
+    grade = "B";
+}
+else if (percentage >= 60) {
+    grade = "C";
+}
+else if (percentage >= 50) {
+    grade = "D";
+}
+else {
+    grade = "F";
+}
+
+if (percentage >= 50) {
+    result = "Pass";
+}
+else {
+    result = "Fail";
+}
+
+document.write("Student: " + name + "<br>");
+document.write("Percentage: " + percentage.toFixed(2) + "%<br>");
+document.write("Grade: " + grade + "<br>");
+document.write("Result: " + result);</script>
+</body>
+</html>

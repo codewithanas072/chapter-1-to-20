@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>var name = prompt("Enter Account Holder Name:");
+var balance = Number(prompt("Enter Current Balance:"));
+var withdraw = Number(prompt("Enter Withdrawal Amount:"));
+
+if (withdraw > 0 && withdraw <= balance) {
+
+    var remaining = balance - withdraw;
+
+    document.write("BANK TRANSACTION<br>");
+    document.write("Account Holder: " + name + "<br>");
+    document.write("Withdraw Amount: " + withdraw + "<br>");
+    document.write("Remaining Balance: " + remaining);
+
+}
+else {
+
+    document.write("Transaction Failed<br>");
+    document.write("Reason: Insufficient Balance");
+
+}
+</script>
+</body>
+</html>
